@@ -40,7 +40,7 @@
 
 ---
 
-**Live product:** [toolhubai.pro](https://toolhubai.pro) &nbsp;·&nbsp; **Source:** [github.com/md-ajim/ToolHub-AI](https://github.com/md-ajim/ToolHub-AI) *(private repository — read access available on request)*
+**Live product:** [toolhubai.pro](https://toolhubai.pro) &nbsp;·&nbsp; **Source:** [github.com/md-ajim/ToolHub-AI](https://github.com/md-ajim/ToolHub-AI) *(not publicly accessible; supervised code walkthrough available upon request)*
 
 </div>
 
@@ -578,7 +578,7 @@ Public access is provided to architecture documentation, system design, and tech
 ## 👨‍💻 About the Author & Contact
 
 **MD AJIM**  
-*Full-Stack Systems Engineer (Django | Next.js | Distributed AI | DevOps)*  
+*Full-Stack Software Engineer | Django • Next.js • AI/LLM Systems • Cloud & DevOps*
 Barisal, Bangladesh • Open to Global Relocation & Remote Opportunities  
 
 - 🌐 **Portfolio Website:** [mdajim.work](http://mdajim.work)
