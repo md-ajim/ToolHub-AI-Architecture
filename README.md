@@ -10,6 +10,10 @@
 
 **A production-grade AI ecosystem unifying multi-provider LLM orchestration, enterprise LLM observability, an in-browser creative studio, 62 cloud tools, and a hybrid classical machine-learning engine.**
 
+> 🔒 **Proprietary Software — Source Code Not Publicly Available**
+>
+> This is a privately owned commercial product. Its production source code and proprietary implementation are maintained in private repositories and are not available for public distribution. Public documentation, architecture diagrams, and technical project details are provided for professional review. Implementation walkthroughs are available upon request through supervised screen-sharing.
+
 [![Next.js 16](https://img.shields.io/badge/Next.js-16.4-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
 [![React 19](https://img.shields.io/badge/React-19.2-61dafb?style=for-the-badge&logo=react)](https://react.dev/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
@@ -562,6 +566,14 @@ The metrics in this README were re-measured and verified against the repository 
 | **AI Image Operations** | **31 operations** | Registered in `backend/apps/ai_tools/registry.py` |
 
 ---
+
+## 🔒 Source Code Ownership & Access Policy
+
+This project is part of my privately owned business portfolio. Its production source code and proprietary business logic are maintained in private repositories and are not publicly available.
+
+Public access is provided to architecture documentation, system design, and technical specifications for evaluation and review.
+
+**Technical Review:** Code walkthroughs are available upon request through supervised screen-sharing. Source code is not available for download, copying, or redistribution.
 
 ## 👨‍💻 About the Author & Contact
 
