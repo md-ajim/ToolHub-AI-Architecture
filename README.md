@@ -11,7 +11,6 @@
 **A production-grade AI ecosystem unifying multi-provider LLM orchestration, enterprise LLM observability, an in-browser creative studio, 62 cloud tools, and a hybrid classical machine-learning engine.**
 
 > 🔒 **Proprietary Software — Source Code Not Publicly Available**
->
 > This is a privately owned commercial product. Its production source code and proprietary implementation are maintained in private repositories and are not available for public distribution. Public documentation, architecture diagrams, and technical project details are provided for professional review. Implementation walkthroughs are available upon request through supervised screen-sharing.
 
 [![Next.js 16](https://img.shields.io/badge/Next.js-16.4-black?style=for-the-badge&logo=next.js)](https://nextjs.org/)
