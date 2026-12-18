@@ -39,7 +39,8 @@
 
 ---
 
-**Live product:** [toolhubai.pro](https://toolhubai.pro) &nbsp;·&nbsp; **Source:** [github.com/md-ajim/ToolHub-AI](https://github.com/md-ajim/ToolHub-AI) *(not publicly accessible; supervised code walkthrough available upon request)*
+<!-- **Live product:** [toolhubai.pro](https://toolhubai.pro) &nbsp;·&nbsp; **Source:** [github.com/md-ajim/ToolHub-AI] -->
+(https://github.com/md-ajim/ToolHub-AI) *(not publicly accessible; supervised code walkthrough available upon request)*
 
 </div>
 
