@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="frontend/public/logo/logo-horizontal-dark.png">
-  <source media="(prefers-color-scheme: light)" srcset="frontend/public/logo/logo-horizontal.png">
-  <img src="frontend/public/logo/logo-horizontal.png" alt="ToolHub-AI Banner" width="480" />
+  <source media="(prefers-color-scheme: dark)" srcset="docs/branding/readme-hero-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="docs/branding/readme-hero-light.png">
+  <img src="docs/branding/readme-hero-light.png" alt="ToolHub-AI — Multi-Model AI Platform Architecture" width="100%" />
 </picture>
 
 # ToolHub-AI — Multi-Model AI, Enterprise Observability & Creator SaaS Platform
